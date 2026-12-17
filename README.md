@@ -1,7 +1,6 @@
 <img width="500" height="500" alt="Biosol" src="https://github.com/user-attachments/assets/b0ac0381-0844-4f8f-95a4-87f1255bd651" />
 
 # Biosol
-## Deployment Date
 December 14, 2026
 ## What is Biosol
 Biosol is a drag-and-drop tool to analyze genetic data in hours instead of weeks, instead of calling statisticians or learning programming.
